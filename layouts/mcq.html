@@ -1,0 +1,32 @@
+<!-- Class 5: a page of a comic. The question is in a speech bubble, the answers are panels with thick black lines. -->
+<style>
+  body { padding: 4px 6px 12px 4px; --line: #161616 } body.dark { --line: #000 }
+  .bubble { position: relative; background: #fff; color: #161616; border: 4px solid var(--line); border-radius: 30px; padding: 16px 20px 20px; min-height: 140px; margin-bottom: 30px }
+  .bubble::before { content: ""; position: absolute; inset: 0; border-radius: 26px; background: radial-gradient(var(--hue) 22%, transparent 24%) 0 0 / 11px 11px; opacity: .13; -webkit-mask: linear-gradient(115deg, transparent 55%, #000); mask: linear-gradient(115deg, transparent 55%, #000) }
+  .tail { position: absolute; left: 44px; bottom: -31px; width: 40px; height: 32px } .tail path { fill: #fff; stroke: var(--line); stroke-width: 4; stroke-linejoin: round }
+  .do { position: relative; display: inline-block; background: #FFD93B; color: #161616; border: 3px solid var(--line); padding: 1px 14px; margin: 0 0 8px -6px; transform: rotate(-2deg); font-size: 18px; font-weight: 800 }
+  .bubble [data-show=big], .bubble .mean { position: relative }
+  .pic { position: relative; display: block; margin: 6px auto; height: 165px; max-width: 100%; object-fit: contain }
+  .mean { color: #555; font-size: 19px }
+  .say { position: absolute; right: -8px; bottom: -22px; width: 56px; height: 56px; background: var(--hue); color: #fff; border: 4px solid var(--line); border-radius: 50%; padding: 9px }
+  .answers { display: grid; gap: 12px } .short .answers { grid-template-columns: 1fr 1fr }
+  .answer { display: flex; align-items: center; gap: 12px; min-height: 66px; padding: 8px 14px 8px 10px; background: var(--a); border: 4px solid var(--line); box-shadow: 5px 5px 0 var(--line); transition: transform .1s, box-shadow .1s }
+  .short.of-3 .answer:last-of-type { grid-column: 1 / 3 }
+  .answer:nth-of-type(2) { background: var(--b) } .answer:nth-of-type(3) { background: var(--c) } .answer:nth-of-type(4) { background: var(--d) }
+  .answer:active { transform: translate(4px, 4px); box-shadow: 1px 1px 0 var(--line) }
+  .no { flex: none; width: 34px; height: 34px; line-height: 32px; text-align: center; background: var(--line); color: #fff; font-weight: 800; font-size: 19px; border-radius: 50% }
+  .told .right { background: var(--right); color: #fff; animation: pow .45s } .told .wrong { background: var(--wrong); color: #fff } .told .rest { opacity: .4 }
+  @keyframes pow { 40% { transform: scale(1.06) rotate(-1.5deg) } }
+</style>
+<div class="bubble">
+  <div class="do" data-show="do"></div>
+  <img class="pic" data-show="img" alt="">
+  <div data-show="big"></div>
+  <div class="mean" data-show="mean"></div>
+  <div class="mean" data-show="text"></div>
+  <svg class="tail" viewBox="0 0 40 32"><path d="M2 0 L8 29 L38 0"/><path d="M4 0h32" style="stroke:#fff;stroke-width:9"/></svg>
+  <div class="say" data-say><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9.2a4 4 0 0 1 0 5.6M18.2 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></div>
+</div>
+<div class="answers">
+  <div class="answer" data-answer><span class="no" data-show="number"></span><span data-show="answer"></span></div>
+</div>
