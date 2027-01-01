@@ -1,0 +1,661 @@
+# word: other words that mean nearly the same. They are never wrong answers for each other.
+abolish: consume, deadline, extinction
+absorb: acquire, combine, consume, engage, fund, involve, occupy
+abuse: contaminate, pollute, resent, sewage
+acceptance: approval, approve, assume, assumption, consent, permit
+accomplish: altogether, average, concentration, devote, effect, entire, execute, manage
+accomplishment: achievement, champion, conquer, triumph, trophy
+accumulate: evolution, evolve, fund
+accurate: correct
+accuse: charge, fault, lodge
+achievement: accomplishment, champion, conquer, triumph, trophy
+acknowledge: appreciate, confess, react, respond, sustain
+acquire: absorb, adopt, assume, benefit, capture, develop, engage, evolve, extract, inherit, isolate, produce, purchase, realize, reclaim, recover
+adapt: adjust, alter, cultivate
+adjust: adapt, alter, correct, decide, justify, modify, reconcile, regulate, resolve, settle
+adopt: acquire, assume
+adore: agony, dread, excellent, extreme, multiple, numerous, preference, seldom, severe, terrible, vast
+advantage: reward
+adventure: attempt, risk
+afford: provide, yield
+agenda: schedule
+aggression: hostility
+agony: adore, dread, encounter, excellent, extreme, immediately, multiple, numerous, preference, rage, seldom, severe, terrible, torture, vast
+aid: assistance, assistant, benefit, care, tributary, volunteer
+ailment: ill, immunity, infect, recovery, symptom, tumour
+alarm: alert
+alert: alarm, awake, energetic
+alley: alternative, corridor, exit, guide, highway, navigate, obstruct, passage, route, shortcut
+allot: apply, assign, distribute, reserve
+alter: adapt, adjust, antique, bestow, capture, charge, clarify, contaminate, contract, contribute, convert, correct, crack, develop, dismiss, dissolve, disturb, dull, enable, extend, impact, lower, modify, ornament, proof, reclaim, reform, relax, replace, restore, substitute, transform, unite
+alternative: alley, corridor, exit, guide, highway, navigate, obstruct, passage, route, shortcut, substitute
+altogether: accomplish, concentration, devote, entire
+amaze: amazement, astonish, stump
+amazement: amaze, astonish
+ambition: bulky, cathedral, chamber, desire, enlarge, fortress, immense, reservoir, vast, widespread
+anaemia: deficiency, hardship, lack, peasant, perfection, poverty, shortage
+analyse: investigate, view
+ancestry: origin
+antique: alter, charge, discount, modify, purchase, valuable, worth
+apologize: justify, plead
+appeal: attract, capture, fascinate, plead, quest
+appliance: burglar, construct, convenience, demolish, lodge, memorial, residence, storehouse
+apply: allot, assign, dedicate, devote, distribute, employ, enforce, execute, exercise, exploit, extend, practice, quest, submit, utilize
+appoint: assign, charge, equip, establish
+appreciate: acknowledge, appreciation, bestow, dignity, glory, honour, realize, reputation, view
+appreciation: appreciate, bestow, dignity, glory, grasp, honour, reputation
+approval: acceptance, approve, assume, assumption, consent, permit
+approve: acceptance, approval, assume, assumption, confirm, consent, evaluate, permit
+area: region
+armour: equip
+artificial: betrayal, deceive, dishonesty, substitute
+aspect: expression, view
+assassinate: chief, drown, emperor, execute, inspector, kingdom, massacre, ruler, tyrant
+assemble: encounter
+assign: allot, apply, appoint, charge, dedicate, distribute, employ, evaluate, promote, regiment, reserve, utilize
+assistance: aid, assistant, tributary, volunteer
+assistant: aid, assistance, tributary, volunteer
+assume: acceptance, acquire, adopt, approval, approve, assumption, capture, conquer, consent, expect, occupy, permit, seize
+assumption: acceptance, approval, approve, assume, certainty, clarify, comprehend, consent, contradict, convey, emphasize, encouragement, exaggerate, exaggeration, fluency, insist, permit, possibility, predict, proclaim, quote, recite, represent
+assurance: assure, authority, confidence, convince, expect, expectation
+assure: assurance, confidence, contract, convince, determine, ensure, expect, expectation, proof
+astonish: amaze, amazement
+attach: condemn, contact, introduce, seize
+attempt: adventure, pioneer, risk
+attract: appeal, capture, fascinate, force
+authority: assurance, confidence, dominance
+average: accomplish, calculate, common, figure
+awake: alert
+balance: calculate, correct, residue
+bargain: negotiate
+beam: broadcast, satellite, transmit
+beg: implore, insist, plead, quest
+behaviour: conduct
+benefit: acquire, aid, welfare
+bestow: alter, appreciate, appreciation, contribute, dignity, glory, honour, modify, reputation
+betrayal: artificial, deceive, dishonesty
+bloom: blossom, develop
+blossom: bloom, develop
+bold: bravery, discourage, encouragement
+bother: charge, impact, provoke
+bravery: bold, discourage, encouragement
+broadcast: beam, circulate, distribute, satellite, transmit
+budget: calculate, figure
+bulky: ambition, cathedral, chamber, enlarge, fortress, immense, reservoir, vast, widespread
+bully: ill, malnutrition
+bundle: packet
+burden: charge, effect
+burglar: appliance, construct, demolish, lodge, memorial, residence, storehouse
+calculate: average, balance, budget, charge, estimate, evaluate, extract, figure, predict, process, rely, resolve
+campaign: movement, promote, stump
+capacity: content
+capture: acquire, alter, appeal, assume, attract, conquer, fascinate, modify, represent, seize
+care: aid, caution, charge, conduct, desire, maintenance, manage, pity, process
+cargo: shipment
+cathedral: ambition, bulky, chamber, enlarge, fortress, immense, reservoir, vast, widespread
+caution: care
+cease: retire, withdraw
+ceremony: fashion, legal, procedure, recipe, regulate, tradition, violate
+certainty: assumption, clarify, comprehend, contradict, convey, emphasize, encouragement, exaggerate, exaggeration, fluency, insist, possibility, predict, proclaim, quote, recite, represent
+chamber: ambition, bulky, cathedral, enlarge, fortress, immense, reservoir, vast, vault, widespread
+champion: accomplishment, achievement, conquer, triumph, trophy
+character: quality, role
+charge: accuse, alter, antique, appoint, assign, bother, burden, calculate, care, determine, discount, disturb, fault, impose, lodge, mission, modify, provide, purchase, valuable, worth
+charming: grand, handsome, magnificent
+chief: assassinate, emperor, inspector, kingdom, principal, ruler, tyrant
+circulate: broadcast, distribute, revolve
+clarify: alter, assumption, certainty, comprehend, contradict, convey, emphasize, encouragement, enlarge, exaggerate, exaggeration, fluency, insist, modify, obvious, possibility, predict, proclaim, quote, recite, represent, spotless
+cling: contact, grasp
+clinic: dwarf, seedling, shortcut
+coincidence: destiny
+collide: conflict
+colony: settlement
+combine: absorb, contribute, unite
+comfort: console, relieve
+comment: gossip
+commitment: goal, intention, mission, motive
+common: average, familiar, frequent, standard
+compassion: merciful, mercy, pity, sympathize, sympathy, welfare
+compliment: congratulate
+component: element
+comprehend: assumption, certainty, clarify, contradict, convey, emphasize, encouragement, exaggerate, exaggeration, figure, fluency, grasp, include, insist, instinct, philosopher, possibility, predict, proclaim, quote, recite, represent
+compromise: determine, endanger, expose, settle
+conceal: disguise, obstruct
+concentration: accomplish, altogether, devote, entire
+condemn: attach, demonstrate, evidence, seize
+condensation: contraction
+conduct: behaviour, care, convey, execute, guide, manage, mislead, transmit
+conductor: director
+confess: acknowledge, correct, error, fault, offence, offender, overlook
+confidence: assurance, assure, authority, convince, expect, expectation
+confine: contain, content, enclose, imprison, ration, regulate, restrict
+confirm: approve, demonstrate, establish, justify, maintain, sustain
+conflict: collide, contrast, dispute, offend, resolve, violate
+congratulate: compliment, triumph
+conquer: accomplishment, achievement, assume, capture, champion, contain, quench, seize, suppress, triumph, trophy
+consent: acceptance, approval, approve, assume, assumption, permit, react, respond, settle, yield
+consequence: effect, impact, import, influence
+conserve: maintain, preserve
+consist: exist
+console: comfort, relieve
+constitution: formation, organization
+construct: appliance, burglar, demolish, lodge, manufacture, memorial, residence, speculate, storehouse
+construction: expression
+consume: abolish, absorb, deadline, engage, exhaust, extinction, occupy
+contact: attach, cling, surround
+contain: confine, conquer, damp, deny, enclose, include, restrict, suppress
+container: utensil
+contaminate: abuse, alter, infect, modify, pollute, resent, sewage
+content: capacity, confine, contentment, delight, fun, happily, happiness, prosperity, rejoice, satisfy
+contentment: content, delight, fun, happily, happiness, prosperity, rejoice, satisfy
+contest: dispute, oppose
+contract: alter, assure, diminish, employ, engage, modify, shrink
+contraction: condensation
+contradict: assumption, certainty, clarify, comprehend, convey, demonstrate, deny, disagree, emphasize, encouragement, establish, exaggerate, exaggeration, fluency, insist, oppose, possibility, predict, proclaim, protest, quote, recite, represent, resist
+contrast: conflict, distinguish, oppose
+contribute: alter, bestow, combine, modify, promote
+controversy: discussion, negotiate, negotiation
+convenience: appliance
+convert: alter, convince, modify, reclaim, replace, utilize
+convey: assumption, certainty, clarify, comprehend, conduct, contradict, emphasize, encouragement, exaggerate, exaggeration, fetch, fluency, insist, possibility, predict, proclaim, quote, recite, represent, suggest, transmit, transport
+convince: assurance, assure, confidence, convert, expect, expectation
+correct: accurate, adjust, alter, balance, confess, decline, descend, error, fault, justify, modify, offence, offender, overlook, reconcile, regulate, remedy
+corridor: alley, alternative, exit, guide, highway, navigate, obstruct, passage, route, shortcut
+cost: demand, involve
+crack: alter, modify, recite, superior, sustain, tornado
+crisis: disaster, endanger, risk
+cruelty: harsh, oppress, scoundrel, tyrant
+crumb: withdraw
+cultivate: adapt, produce
+curiosity: desire, longing, peculiarity, preference
+cushion: modify
+custody: grab, grasp, imprison, imprisonment
+damp: contain, dull, humidity
+deadline: abolish, consume, extinction
+decay: decline, decomposition
+deceive: artificial, betrayal, dishonesty, mislead
+decide: adjust, determine, influence, regulate, resolve, settle, stimulate
+decline: correct, decay, deprive, descend, diminish, react, reject, respond
+decomposition: decay
+dedicate: apply, assign, devote, employ, utilize
+deficiency: anaemia, hardship, lack, peasant, perfection, poverty, shortage
+delight: content, contentment, fun, happily, happiness, prosperity, rejoice, satisfy, transport
+demand: cost, expect, involve, quest
+demolish: appliance, burglar, construct, humiliate, lodge, memorial, residence, storehouse
+demonstrate: condemn, confirm, contradict, establish, evidence, exhibit, protest, reflect, resist, sustain
+dense: dull
+dentist: medical, pesticide, remedy, surgery, vaccine
+deny: contain, contradict, prohibit, prohibition, refusal, reject, renounce
+depression: disappointment, grieve, impression, lament, miserable, sadness, tragedy
+deprive: decline
+descend: correct, decline, settle
+desire: ambition, care, curiosity, longing, preference, quest
+despise: gaze, overlook, suspect
+destiny: coincidence
+detect: discovery, expedition, quest
+determine: assure, charge, compromise, decide, ensure, identify, influence, regulate, resolve, settle
+develop: acquire, alter, bloom, blossom, emerge, evolve, generate, germinate, modify, occur, originate, produce, progress, settle, speculate
+development: evolution, growth
+devote: accomplish, altogether, apply, concentration, dedicate, employ, entire, reserve, utilize
+dignity: appreciate, appreciation, bestow, glory, honour, reputation
+diminish: contract, decline, shrink, wither
+director: conductor
+disagree: contradict
+disappointment: depression, grieve, lament, miserable, sadness, tragedy
+disaster: crisis, endanger, risk, tragedy
+disclose: expose, reveal
+discount: antique, charge, dismiss, ignore, purchase, reject, valuable, worth
+discourage: bold, bravery, encouragement, reject
+discovery: detect, expedition, quest
+discriminate: distinguish, isolate, spot
+discussion: controversy, negotiate, negotiation
+disguise: conceal
+disgust: offend, stimulate
+dishonesty: artificial, betrayal, deceive
+dismiss: alter, discount, dissolve, ignore, modify, reject, retire
+display: exhibit, expose, produce
+dispute: conflict, contest, resolve
+dissolve: alter, dismiss, modify, resolve
+distinguish: contrast, discriminate, identify, resolve, spot
+distribute: allot, apply, assign, broadcast, circulate, exist, export
+disturb: alter, charge, impress, interrupt, modify, violate
+dominance: authority
+dominate: dwarf, influence, overlook, possess
+dread: adore, agony, excellent, extreme, fierce, horrible, multiple, nervous, numerous, panic, preference, seldom, severe, terrible, terrify, vast
+drown: assassinate, eliminate, execute, exit, extinguish, massacre, perish
+dull: alter, damp, dense, modify
+dwarf: clinic, dominate, overlook, seedling, shortcut
+effect: accomplish, burden, consequence, execute, force, impact, impression, influence, stimulate
+element: component
+eliminate: drown, evacuate, except, exclude, exhaust, expel, extinguish, reject, vomit, withdraw
+emerge: develop, originate
+emperor: assassinate, chief, inspector, kingdom, ruler, tyrant
+emphasize: assumption, certainty, clarify, comprehend, contradict, convey, encouragement, exaggerate, exaggeration, fluency, force, immunity, insist, nourish, nutrient, possibility, powerful, predict, proclaim, quote, recite, represent, vision
+employ: apply, assign, contract, dedicate, devote, employment, engage, exercise, exploit, extend, practice, utilize
+employment: employ, exercise
+enable: alter, equip, modify
+enclose: confine, contain, introduce, surround
+encounter: agony, assemble, immediately, rage, severe
+encouragement: assumption, bold, bravery, certainty, clarify, comprehend, contradict, convey, discourage, emphasize, exaggerate, exaggeration, fluency, insist, possibility, predict, proclaim, quote, recite, represent
+endanger: compromise, crisis, disaster, exist, expose, impact, risk
+endure: exist, permit, persist, tolerate, withstand
+energetic: alert, physical
+enforce: apply, execute, impose
+engage: absorb, acquire, consume, contract, employ, involve, occupy, practice, provide, pursue, recruit
+enlarge: ambition, bulky, cathedral, chamber, clarify, fortress, illustrate, immense, reservoir, vast, widespread
+enmity: hostility
+ensure: assure, determine, proof
+entire: accomplish, altogether, concentration, devote
+entry: introduction
+equip: appoint, armour, enable, instrument, mission, occasion, privilege, provide
+error: confess, correct, fault, offence, offender, overlook
+establish: appoint, confirm, contradict, demonstrate, generate, install, introduce, launch, pioneer, sustain, yield
+estimate: calculate, evaluate, figure
+evacuate: eliminate
+evaluate: approve, assign, calculate, estimate, expect, figure, reject
+evidence: condemn, demonstrate, reflect
+evolution: accumulate, development, evolve
+evolve: accumulate, acquire, develop, evolution, germinate, produce
+exaggerate: assumption, certainty, clarify, comprehend, contradict, convey, emphasize, encouragement, exaggeration, fluency, insist, mislead, possibility, predict, proclaim, quote, recite, represent
+exaggeration: assumption, certainty, clarify, comprehend, contradict, convey, emphasize, encouragement, exaggerate, fluency, insist, possibility, predict, proclaim, quote, recite, represent
+excellent: adore, agony, dread, extreme, multiple, numerous, preference, seldom, severe, superior, terrible, vast
+except: eliminate, exclude, extinguish
+exclude: eliminate, except, expel, extinguish, lack, prohibit
+execute: accomplish, apply, assassinate, conduct, drown, effect, enforce, massacre, practice, recite
+exercise: apply, employ, employment, practice, utilize
+exhale: impress
+exhaust: consume, eliminate, expel, fatigue, occupy, weary
+exhibit: demonstrate, display, expose, possess, produce
+exist: consist, distribute, endanger, endure, inhabit
+exit: alley, alternative, corridor, drown, guide, highway, navigate, obstruct, passage, perish, route, shortcut, yield
+expect: assume, assurance, assure, confidence, convince, demand, evaluate, expectation, speculate, view
+expectation: assurance, assure, confidence, convince, expect
+expedition: detect, discovery, quest
+expel: eliminate, exclude, exhaust
+experiment: investigate
+exploit: apply, employ, utilize
+explore: investigate, pioneer
+export: distribute, merchandise
+expose: compromise, disclose, display, endanger, exhibit, impact, produce, reveal
+expression: aspect, construction, reflection
+extend: alter, apply, employ, gesture, modify, provide, utilize
+extinction: abolish, consume, deadline
+extinguish: drown, eliminate, except, exclude, quench
+extract: acquire, calculate, figure, withdraw
+extreme: adore, agony, dread, excellent, multiple, numerous, preference, seldom, severe, terrible, vast
+fable: fiction
+fabric: textile
+familiar: common
+fare: proceed
+fascinate: appeal, attract, capture, grab, seize
+fashion: ceremony, legal, procedure, recipe, regulate, tradition, violate
+fatigue: exhaust, retire, weary, withdraw
+fault: accuse, charge, confess, correct, error, offence, offender, overlook
+fetch: convey, transmit, transport
+fiction: fable
+fierce: dread, furious, horrible, nervous, panic, terrible, terrify
+figure: average, budget, calculate, comprehend, estimate, evaluate, extract, grasp, process, realize, resolve
+flourish: prosper, thrive
+fluency: assumption, certainty, clarify, comprehend, contradict, convey, emphasize, encouragement, exaggerate, exaggeration, insist, possibility, predict, proclaim, quote, recite, represent
+force: attract, effect, emphasize, immunity, impact, insist, nourish, nutrient, powerful, pressure, vision
+formation: constitution, organization
+fortress: ambition, bulky, cathedral, chamber, enlarge, immense, reservoir, vast, vault, widespread
+frequent: common, haunt
+frustration: furious, offend, rage
+fun: content, contentment, delight, happily, happiness, prosperity, rejoice, satisfy
+fund: absorb, accumulate, provide
+furious: fierce, frustration, offend, rage
+gang: mob
+garland: ornament
+gaze: despise, overlook, suspect
+generate: develop, establish, produce, yield
+genuine: motive, sincere
+germ: microbe
+germinate: develop, evolve
+gesture: extend
+glory: appreciate, appreciation, bestow, dignity, honour, rejoice, reputation, triumph
+goal: commitment, intention, mission, motive
+gossip: comment
+grab: custody, fascinate, grasp, imprison, imprisonment, seize
+grand: charming, handsome, magnificent
+grasp: appreciation, cling, comprehend, custody, figure, grab, imprison, imprisonment
+grieve: depression, disappointment, lament, miserable, pity, sadness, tragedy
+growth: development
+guide: alley, alternative, conduct, corridor, exit, highway, mislead, navigate, obstruct, passage, route, shortcut
+handsome: charming, grand, magnificent
+happily: content, contentment, delight, fun, happiness, prosperity, rejoice, satisfy
+happiness: content, contentment, delight, fun, happily, prosperity, rejoice, satisfy
+hardship: anaemia, deficiency, lack, peasant, perfection, poverty, shortage
+harsh: cruelty, oppress, scoundrel, tyrant
+haste: precipitation
+haunt: frequent, pursue
+heir: successor
+highway: alley, alternative, corridor, exit, guide, navigate, obstruct, passage, route, shortcut
+honour: appreciate, appreciation, bestow, dignity, glory, reputation, reward, tolerate
+horrible: dread, fierce, nervous, panic, terrible, terrify
+hostel: lodge
+hostility: aggression, enmity
+humanity: mankind
+humidity: damp
+humiliate: demolish, humiliation, injure, offend, sarcasm
+humiliation: humiliate, sarcasm
+identify: determine, distinguish, recite, view
+idol: perfection
+ignore: discount, dismiss, neglect, reject
+ill: ailment, bully, malnutrition
+illustrate: enlarge, ornament
+imagination: resource, vision
+immediately: agony, encounter, rage, severe
+immense: ambition, bulky, cathedral, chamber, enlarge, fortress, reservoir, vast, widespread
+immunity: ailment, emphasize, force, infect, insist, nourish, nutrient, powerful, recovery, symptom, tumour, vision
+impact: alter, bother, consequence, effect, endanger, expose, force, influence, modify, process, stimulate
+implore: beg, insist, plead
+import: consequence, merchandise
+impose: charge, enforce
+impress: disturb, exhale, infect, motivate, pierce
+impression: depression, effect
+imprison: confine, custody, grab, grasp, imprisonment
+imprisonment: custody, grab, grasp, imprison
+include: comprehend, contain, involve, permit, view
+indicate: predict, reflect, represent, suggest
+infect: ailment, contaminate, immunity, impress, pollute, recovery, symptom, tumour
+influence: consequence, decide, determine, dominate, effect, impact, prejudice, pressure, regulate, tempt
+inhabit: exist, lodge, occupy
+inhale: inspire
+inherit: acquire
+injure: humiliate, offend, provoke, torture
+insist: assumption, beg, certainty, clarify, comprehend, contradict, convey, emphasize, encouragement, exaggerate, exaggeration, fluency, force, immunity, implore, maintain, nourish, nutrient, possibility, powerful, predict, proclaim, quote, recite, represent, vision
+inspector: assassinate, chief, emperor, kingdom, ruler, tyrant
+inspire: inhale, occasion, stimulate
+install: establish
+instinct: comprehend, philosopher
+instrument: equip
+insurance: policy
+intention: commitment, goal, mission, motive
+interpreter: representative
+interrupt: disturb
+introduce: attach, enclose, establish, pioneer, precede, transplant
+introduction: entry
+investigate: analyse, experiment, explore
+involve: absorb, cost, demand, engage, include, occupy
+isolate: acquire, discriminate, withdraw
+joint: provide
+justify: adjust, apologize, confirm, correct, maintain, plead, relieve
+kingdom: assassinate, chief, emperor, inspector, ruler, tyrant
+labour: undergo
+lack: anaemia, deficiency, exclude, hardship, peasant, perfection, poverty, shortage
+lament: depression, disappointment, grieve, miserable, sadness, tragedy
+launch: establish, origin, originate, throughout
+layer: mould
+legal: ceremony, fashion, procedure, recipe, regulate, tradition, violate
+linger: persist
+lodge: accuse, appliance, burglar, charge, construct, demolish, hostel, inhabit, memorial, residence, society, storehouse
+longing: curiosity, desire, preference
+lower: alter, modify
+magnificent: charming, grand, handsome
+maintain: confirm, conserve, insist, justify, preserve, proclaim, sustain
+maintenance: care
+malnutrition: bully, ill
+manage: accomplish, care, conduct, process, supervise
+mankind: humanity
+manufacture: construct, produce
+massacre: assassinate, drown, execute
+medal: reward
+medical: dentist, pesticide, remedy, surgery, vaccine
+memorial: appliance, burglar, construct, demolish, lodge, residence, storehouse
+merchandise: export, import
+merciful: compassion, mercy, pity, sympathize, sympathy, welfare
+mercy: compassion, merciful, pity, sympathize, sympathy, welfare
+microbe: germ
+miser: temptation
+miserable: depression, disappointment, grieve, lament, sadness, tragedy
+mislead: conduct, deceive, exaggerate, guide
+mission: charge, commitment, equip, goal, intention, motive, occasion, privilege
+mob: gang
+modesty: reserve
+modify: adjust, alter, antique, bestow, capture, charge, clarify, contaminate, contract, contribute, convert, correct, crack, cushion, develop, dismiss, dissolve, disturb, dull, enable, extend, impact, lower, ornament, proof, reclaim, reform, relax, replace, restore, restrict, substitute, transform, unite
+motivate: impress
+motive: commitment, genuine, goal, intention, mission
+mould: layer, process, sculpture
+movement: campaign
+multiple: adore, agony, dread, excellent, extreme, numerous, preference, seldom, severe, terrible, vast
+natural: physical
+navigate: alley, alternative, corridor, exit, guide, highway, obstruct, passage, route, shortcut
+neglect: ignore, negligence, overlook
+negligence: neglect
+negotiate: bargain, controversy, discussion, negotiation
+negotiation: controversy, discussion, negotiate
+nervous: dread, fierce, horrible, panic, terrible, terrify
+nourish: emphasize, force, immunity, insist, nutrient, powerful, provide, sustain, vision
+novel: original
+numerous: adore, agony, dread, excellent, extreme, multiple, preference, seldom, severe, terrible, vast
+nutrient: emphasize, force, immunity, insist, nourish, powerful, vision
+objection: protest
+observation: reflection
+obstruct: alley, alternative, conceal, corridor, exit, guide, highway, navigate, passage, route, shortcut
+obvious: clarify, spotless
+occasion: equip, inspire, mission, privilege
+occupy: absorb, assume, consume, engage, exhaust, inhabit, involve
+occur: develop, proceed
+offence: confess, correct, error, fault, offender, overlook
+offend: conflict, disgust, frustration, furious, humiliate, injure, provoke, rage, violate
+offender: confess, correct, error, fault, offence, overlook
+opponent: opposition
+oppose: contest, contradict, contrast, protest, pursue, react, resist, withstand
+opposition: opponent
+oppress: cruelty, harsh, scoundrel, suppress, tyrant
+organization: constitution, formation
+origin: ancestry, launch, originate, throughout
+original: novel
+originate: develop, emerge, launch, origin, throughout
+ornament: alter, garland, illustrate, modify
+overlook: confess, correct, despise, dominate, dwarf, error, fault, gaze, neglect, offence, offender, suspect
+packet: bundle
+panic: dread, fierce, horrible, nervous, terrible, terrify
+passage: alley, alternative, corridor, exit, guide, highway, navigate, obstruct, route, shortcut
+passion: rage
+peasant: anaemia, deficiency, hardship, lack, perfection, poverty, shortage
+peculiarity: curiosity
+perfection: anaemia, deficiency, hardship, idol, lack, peasant, poverty, shortage
+perish: drown, exit, yield
+permit: acceptance, approval, approve, assume, assumption, consent, endure, include, privilege, tolerate
+persist: endure, linger, preserve
+pesticide: dentist, medical, remedy, surgery, vaccine
+philosopher: comprehend, instinct
+physical: energetic, natural
+pierce: impress
+pioneer: attempt, establish, explore, introduce
+pity: care, compassion, grieve, merciful, mercy, sympathize, sympathy, welfare
+plead: apologize, appeal, beg, implore, justify
+policy: insurance
+pollute: abuse, contaminate, infect, resent, sewage
+possess: dominate, exhibit
+possibility: assumption, certainty, clarify, comprehend, contradict, convey, emphasize, encouragement, exaggerate, exaggeration, fluency, insist, predict, proclaim, quote, recite, represent
+poverty: anaemia, deficiency, hardship, lack, peasant, perfection, shortage
+powerful: emphasize, force, immunity, insist, nourish, nutrient, vision
+practice: apply, employ, engage, execute, exercise, pursue, utilize
+precede: introduce
+precipitation: haste, rainfall, tornado
+predict: assumption, calculate, certainty, clarify, comprehend, contradict, convey, emphasize, encouragement, exaggerate, exaggeration, fluency, indicate, insist, possibility, proclaim, quote, recite, represent
+preference: adore, agony, curiosity, desire, dread, excellent, extreme, longing, multiple, numerous, seldom, severe, terrible, vast
+prejudice: influence
+preserve: conserve, maintain, persist, proceed, sustain
+pressure: force, influence
+principal: chief
+privilege: equip, mission, occasion, permit
+procedure: ceremony, fashion, legal, process, recipe, regulate, tradition, violate
+proceed: fare, occur, preserve
+process: calculate, care, figure, impact, manage, mould, procedure, transform, troop
+procession: progress
+proclaim: assumption, certainty, clarify, comprehend, contradict, convey, emphasize, encouragement, exaggerate, exaggeration, fluency, insist, maintain, possibility, predict, quote, recite, represent
+produce: acquire, cultivate, develop, display, evolve, exhibit, expose, generate, manufacture, proof, yield
+progress: develop, procession
+prohibit: deny, exclude, prohibition, refusal, reject
+prohibition: deny, prohibit, refusal, reject
+promote: assign, campaign, contribute
+proof: alter, assure, ensure, modify, produce
+prosper: flourish, thrive
+prosperity: content, contentment, delight, fun, happily, happiness, rejoice, satisfy
+protest: contradict, demonstrate, objection, oppose, rebel, resist
+provide: afford, charge, engage, equip, extend, fund, joint, nourish, satisfy, sustain, yield
+provoke: bother, injure, offend, stimulate, tempt
+purchase: acquire, antique, charge, discount, valuable, worth
+pursue: engage, haunt, oppose, practice, react
+quality: character, superior
+quench: conquer, extinguish, satisfy, suppress
+quest: appeal, apply, beg, demand, desire, detect, discovery, expedition, reserve
+quote: assumption, certainty, clarify, comprehend, contradict, convey, emphasize, encouragement, exaggerate, exaggeration, fluency, insist, possibility, predict, proclaim, recite, represent
+rage: agony, encounter, frustration, furious, immediately, offend, passion, severe
+rainfall: precipitation, tornado
+ration: confine
+react: acknowledge, consent, decline, oppose, pursue, reject, resist, respond
+realize: acquire, appreciate, figure, yield
+rebel: protest, resist
+recipe: ceremony, fashion, legal, procedure, regulate, tradition, violate
+recite: assumption, certainty, clarify, comprehend, contradict, convey, crack, emphasize, encouragement, exaggerate, exaggeration, execute, fluency, identify, insist, possibility, predict, proclaim, quote, represent
+reclaim: acquire, alter, convert, modify, recover, reform
+reconcile: adjust, correct, resign, settle, submit
+recover: acquire, reclaim
+recovery: ailment, immunity, infect, symptom, tumour
+recruit: engage
+reflect: demonstrate, evidence, indicate, speculate
+reflection: expression, observation
+reform: alter, modify, reclaim
+refusal: deny, prohibit, prohibition, reject
+regiment: assign
+region: area
+regulate: adjust, ceremony, confine, correct, decide, determine, fashion, influence, legal, procedure, recipe, restrict, tradition, violate, zone
+rehabilitate: restore
+reject: decline, deny, discount, discourage, dismiss, eliminate, evaluate, ignore, prohibit, prohibition, react, refusal, renounce, resist, respond
+rejoice: content, contentment, delight, fun, glory, happily, happiness, prosperity, satisfy, triumph
+relax: alter, modify
+relief: substitute
+relieve: comfort, console, justify, remedy
+rely: calculate
+remedy: correct, dentist, medical, pesticide, relieve, surgery, vaccine
+renounce: deny, reject, resign, withdraw
+renovate: stimulate
+replace: alter, convert, modify, substitute
+represent: assumption, capture, certainty, clarify, comprehend, contradict, convey, emphasize, encouragement, exaggerate, exaggeration, fluency, indicate, insist, possibility, predict, proclaim, quote, recite
+representative: interpreter
+reputation: appreciate, appreciation, bestow, dignity, glory, honour
+resent: abuse, contaminate, pollute, sewage
+reserve: allot, assign, devote, modesty, quest, substitute
+reservoir: ambition, bulky, cathedral, chamber, enlarge, fortress, immense, vast, widespread
+residence: appliance, burglar, construct, demolish, lodge, memorial, storehouse
+residue: balance
+resign: reconcile, renounce, retire, submit
+resist: contradict, demonstrate, oppose, protest, react, rebel, reject, respond, withstand
+resolve: adjust, calculate, conflict, decide, determine, dispute, dissolve, distinguish, figure, settle, spot
+resource: imagination
+respond: acknowledge, consent, decline, react, reject, resist
+restore: alter, modify, rehabilitate
+restrict: confine, contain, modify, regulate
+retire: cease, dismiss, fatigue, resign, retreat, weary, withdraw
+retreat: retire, withdraw
+reveal: disclose, expose
+revolve: circulate, rotate
+reward: advantage, honour, medal
+rigid: strict
+risk: adventure, attempt, crisis, disaster, endanger
+role: character
+rotate: revolve
+route: alley, alternative, corridor, exit, guide, highway, navigate, obstruct, passage, shortcut
+ruler: assassinate, chief, emperor, inspector, kingdom, tyrant
+sadness: depression, disappointment, grieve, lament, miserable, tragedy
+sarcasm: humiliate, humiliation
+satellite: beam, broadcast, transmit
+satisfy: content, contentment, delight, fun, happily, happiness, prosperity, provide, quench, rejoice
+schedule: agenda
+scoundrel: cruelty, harsh, oppress, tyrant, villain
+sculpture: mould
+sediment: settle
+seedling: clinic, dwarf, shortcut
+seize: assume, attach, capture, condemn, conquer, fascinate, grab
+seldom: adore, agony, dread, excellent, extreme, multiple, numerous, preference, severe, terrible, vast
+settle: adjust, compromise, consent, decide, descend, determine, develop, reconcile, resolve, sediment
+settlement: colony
+severe: adore, agony, dread, encounter, excellent, extreme, immediately, multiple, numerous, preference, rage, seldom, strict, terrible, vast
+sewage: abuse, contaminate, pollute, resent
+shipment: cargo
+shortage: anaemia, deficiency, hardship, lack, peasant, perfection, poverty
+shortcut: alley, alternative, clinic, corridor, dwarf, exit, guide, highway, navigate, obstruct, passage, route, seedling
+shrink: contract, diminish, wither
+sincere: genuine
+situation: spot
+society: lodge
+speculate: construct, develop, expect, reflect
+spot: discriminate, distinguish, resolve, situation
+spotless: clarify, obvious
+standard: common
+stimulate: decide, disgust, effect, impact, inspire, provoke, renovate, tempt
+storehouse: appliance, burglar, construct, demolish, lodge, memorial, residence
+strict: rigid, severe
+stump: amaze, campaign
+submit: apply, reconcile, resign, suggest, undergo, yield
+substitute: alter, alternative, artificial, modify, relief, replace, reserve, utility
+successor: heir
+suggest: convey, indicate, submit
+superior: crack, excellent, quality
+supervise: manage
+suppress: conquer, contain, oppress, quench
+surgery: dentist, medical, pesticide, remedy, vaccine
+surround: contact, enclose, surroundings
+surroundings: surround
+suspect: despise, gaze, overlook
+sustain: acknowledge, confirm, crack, demonstrate, establish, maintain, nourish, preserve, provide
+sympathize: compassion, merciful, mercy, pity, sympathy, welfare
+sympathy: compassion, merciful, mercy, pity, sympathize, welfare
+symptom: ailment, immunity, infect, recovery, tumour
+tempt: influence, provoke, stimulate
+temptation: miser
+terrible: adore, agony, dread, excellent, extreme, fierce, horrible, multiple, nervous, numerous, panic, preference, seldom, severe, terrify, vast
+terrify: dread, fierce, horrible, nervous, panic, terrible
+textile: fabric
+thrive: flourish, prosper
+throughout: launch, origin, originate
+tolerate: endure, honour, permit
+tornado: crack, precipitation, rainfall
+torture: agony, injure
+trader: vendor
+tradition: ceremony, fashion, legal, procedure, recipe, regulate, violate
+tragedy: depression, disappointment, disaster, grieve, lament, miserable, sadness
+transform: alter, modify, process
+transmit: beam, broadcast, conduct, convey, fetch, satellite, transport
+transplant: introduce
+transport: convey, delight, fetch, transmit
+tremor: vibration
+tributary: aid, assistance, assistant, volunteer
+triumph: accomplishment, achievement, champion, congratulate, conquer, glory, rejoice, trophy
+troop: process
+trophy: accomplishment, achievement, champion, conquer, triumph
+tumour: ailment, immunity, infect, recovery, symptom
+tyrant: assassinate, chief, cruelty, emperor, harsh, inspector, kingdom, oppress, ruler, scoundrel
+undergo: labour, submit
+unite: alter, combine, modify
+utensil: container
+utility: substitute
+utilize: apply, assign, convert, dedicate, devote, employ, exercise, exploit, extend, practice
+vacancy: vacuum
+vaccine: dentist, medical, pesticide, remedy, surgery
+vacuum: vacancy
+valuable: antique, charge, discount, purchase, worth
+vast: adore, agony, ambition, bulky, cathedral, chamber, dread, enlarge, excellent, extreme, fortress, immense, multiple, numerous, preference, reservoir, seldom, severe, terrible, widespread
+vault: chamber, fortress
+vendor: trader
+vibration: tremor
+view: analyse, appreciate, aspect, expect, identify, include
+villain: scoundrel
+violate: ceremony, conflict, disturb, fashion, legal, offend, procedure, recipe, regulate, tradition
+vision: emphasize, force, imagination, immunity, insist, nourish, nutrient, powerful
+volunteer: aid, assistance, assistant, tributary
+vomit: eliminate
+weary: exhaust, fatigue, retire, withdraw
+welfare: benefit, compassion, merciful, mercy, pity, sympathize, sympathy
+widespread: ambition, bulky, cathedral, chamber, enlarge, fortress, immense, reservoir, vast
+withdraw: cease, crumb, eliminate, extract, fatigue, isolate, renounce, retire, retreat, weary
+wither: diminish, shrink
+withstand: endure, oppose, resist
+worth: antique, charge, discount, purchase, valuable
+yield: afford, consent, establish, exit, generate, perish, produce, provide, realize, submit
+zone: regulate
